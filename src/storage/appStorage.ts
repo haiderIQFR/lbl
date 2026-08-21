@@ -38,5 +38,5 @@ export async function addCompletedSession(entry: CompletedSession): Promise<Comp
 }
 
 export async function clearAll(): Promise<void> {
-  await AsyncStorage.removeMany([KEYS.profile, KEYS.program, KEYS.history]);
+  await AsyncStorage.multiRemove([KEYS.profile, KEYS.program, KEYS.history]);
 }

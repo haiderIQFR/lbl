@@ -37,7 +37,7 @@ médicaux.
 
 ## Stack technique
 
-- [Expo SDK 57](https://docs.expo.dev/versions/v57.0.0/) (React Native 0.86, React 19)
+- [Expo SDK 54](https://docs.expo.dev/versions/v54.0.0/) (React Native 0.81, React 19)
 - TypeScript
 - [React Navigation](https://reactnavigation.org/) (stack + bottom tabs)
 - `@react-native-async-storage/async-storage` pour la persistance locale
