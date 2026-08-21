@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "ReSport",
+    "slug": "resport-reprise-sportive",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0F1720",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.resport.reprise"
+    },
+    "android": {
+      "package": "com.resport.reprise",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1720",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
